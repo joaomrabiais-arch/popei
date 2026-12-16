@@ -31,7 +31,8 @@ TAG_UKR = T("UKRAINE · RUSSIAN STRIKES THIS MONTH", "UCRÂNIA · ATAQUES RUSSOS
 TAG_DOZE = T("ROUND TABLE · DAY 2", "MESA REDONDA · DIA 2")
 
 
-UA_CROP = "888:500:196:288"  # cut out the clip's burned-in captions ("X region / Russian terror")
+WH_CROP = "1600:900:160:0"  # drop the White House "Text POTUS" banner, keep 16:9
+UA_CROP = "710:400:300:400"  # cut out the clip's burned-in captions ("X region / Russian terror")
 
 
 def C(clip, start, **k):
@@ -73,7 +74,7 @@ TIMELINE = [
         P("chegada-*", w=1.0),
         P("trilateral-*", w=1.0, sync="billion-dollar trade deals"),
         C("merz-x.mp4", 2.0, w=1.0, credit=WH, tag=TAG_MERZ, sync="between Germany and Russia"),
-        C("lula-seated.mp4", 0.0, w=1.2, credit=WH, tag=TAG_ROOM, sync="stays in his chair"),
+        C("lula-seated.mp4", 0.0, crop=WH_CROP, w=1.2, credit=WH, tag=TAG_ROOM, sync="stays in his chair"),
         K(card="bill", head=T("G20 PRESS CENTER", "CENTRO DE IMPRENSA G20"), tip=T("ADD A TIP?", "ADICIONAR GORJETA?"),
           rows=[(T("Trump water", "Água Trump"), "$3.00"), (T("Coffee", "Café"), "$3.00")], w=0.9, sync="bottle of water"),
         P("sessao2-*", w=0.9, sync="refused to sign"),
@@ -139,14 +140,17 @@ TIMELINE = [
         KEY("was not invited", "ZELENSKYY: NOT INVITED", "não foi convidado", "ZELENSKY: NÃO CONVIDADO"),
         KEY("Just not Ukraine", "JUST NOT UKRAINE", "Só não a Ucrânia", "SÓ NÃO A UCRÂNIA"),
         KEY("the IMF and the World Bank", "UN · IMF · WORLD BANK: OUT", "o FMI e o Banco Mundial", "ONU · FMI · BANCO MUNDIAL: FORA"),
+        KEY("African Union protested", "AFRICAN UNION PROTESTS", "A União Africana protestou", "A UNIÃO AFRICANA PROTESTA"),
     ], "shots": [
         P("sessao1-*"),
         K(card="list", title=T("The guest list", "A lista de convidados"), rows=[
             ("✕", T("South Africa — founding member, not invited", "África do Sul — membro fundador, não convidada"), RED),
             ("✓", T("Vladimir Putin — invited (by video)", "Vladimir Putin — convidado (por vídeo)"), GREEN),
             ("✕", T("Volodymyr Zelenskyy — not invited", "Volodymyr Zelensky — não convidado"), RED)], w=1.6, sync="wasn't invited"),
-        P("sessao2-*"),
-        C("zelensky-statement.mp4", 14, crop=UA_CROP, credit=UA, tag=TAG_UKR),
+        P("familia-*", w=0.9, sync="African Union protested"),
+        C("collins-presser-AP.mp4", 2.0, w=0.8, credit=AP, tag=TAG_PRESSER, sync="No regrets"),
+        P("sessao2-*", sync="on the other hand, was invited"),
+        C("zelensky-statement.mp4", 14, crop=UA_CROP, credit=UA, tag=TAG_UKR, sync="was not invited"),
         K(card="big", kicker="Donald Trump", text=T("\"RUSSIA IS A MEMBER OF THE G20.\"", "\"A RÚSSIA É MEMBRO DO G20.\""), size=110),
         C("zelensky-statement.mp4", 30, crop=UA_CROP, tag=TAG_UKR),
         K(card="big", text=T("17 GUEST COUNTRIES. NOT UKRAINE.", "17 PAÍSES CONVIDADOS. A UCRÂNIA NÃO."), size=110, sync="from Poland to Vietnam"),
@@ -173,7 +177,7 @@ TIMELINE = [
         C("collins-presser-AP.mp4", 20.0, cap=T("\"I'm not involved in that.\"", "\"Não tenho nada a ver com isso.\""), tag=TAG_PRESSER),
         P("xi-*", lower=(T("Xi Jinping", "Xi Jinping"), T("President of China", "Presidente da China")), sync="Trump met Xi Jinping again"),
         K(card="big", kicker=T("U.S.–China trade truce", "Trégua comercial EUA–China"), text=T("EXPIRES IN JANUARY", "EXPIRA EM JANEIRO"), size=130),
-        P(FRONT[0], cap=T("FRONT ROW: XI · TRUMP · ERDOĞAN", "PRIMEIRA FILA: XI · TRUMP · ERDOĞAN"), cap_size=64, w=1.4),
+        P(FRONT[0], cap=T("FRONT ROW: XI · TRUMP · ERDOĞAN", "PRIMEIRA FILA: XI · TRUMP · ERDOĞAN"), cap_size=64, w=1.4, music="Inspired.mp3"),
     ]},
     # ------------------------------------------------------------------ 06 Russia
     {"id": "06", "chapter": T("Russia Comes Back", "A Volta da Rússia"), "music": "Prelude and Action.mp3", "keys": [
@@ -184,7 +188,7 @@ TIMELINE = [
         KEY("just disgusting", "\"JUST DISGUSTING\"", "simplesmente nojento", "\"SIMPLESMENTE NOJENTO\""),
         KEY("published the photos", "MOSCOW PUBLISHES THE PHOTOS", "publicou as fotos", "MOSCOU PUBLICA AS FOTOS"),
     ], "shots": [
-        C("merz-x.mp4", 116.5, lower=(T("Sergey Lavrov", "Serguei Lavrov"), T("Russian Foreign Minister", "Chanceler da Rússia")), credit=WH, tag=TAG_ROOM),
+        C("merz-x.mp4", 118.0, end=124.3, lower=(T("Sergey Lavrov", "Serguei Lavrov"), T("Russian Foreign Minister", "Chanceler da Rússia")), credit=WH, tag=TAG_ROOM),
         K(card="big", kicker=T("Atlanta · October 30, 2026", "Atlanta · 30 de outubro de 2026"),
           text=T("EUROPE REFUSES TO POSE WITH LAVROV", "EUROPA SE RECUSA A POSAR COM LAVROV"),
           sub=T("Rubio cancels the G20 foreign ministers' photo", "Rubio cancela a foto dos chanceleres do G20"), size=96, sync="refused to stand in the same picture"),
@@ -194,7 +198,7 @@ TIMELINE = [
         C("lavrov-arrival-honorguard.mp4", 0.0, w=1.3, tag=TAG_ARRIVAL),
         K(card="big", text=T("\"JUST DISGUSTING\"", "\"SIMPLESMENTE NOJENTO\""),
           sub=T("Critics online, on the honor guard and the Russian flag", "Críticos nas redes, sobre a guarda de honra e a bandeira russa"), size=140, sync="just disgusting"),
-        C("maralago-dinner.mp4", 300, cap=T("Mar-a-Lago, first night", "Mar-a-Lago, primeira noite"), credit=HILL, tag=TAG_DINNER),
+        C("maralago-dinner.mp4", 300, cap=T("Mar-a-Lago, first night", "Mar-a-Lago, primeira noite"), credit=HILL, tag=TAG_DINNER, music="Gymnopedie No 1.mp3"),
         K(card="list", title=T("Photos published by Russian state media", "Fotos publicadas pela mídia estatal russa"), rows=[
             ("•", T("Lavrov + JD Vance", "Lavrov + JD Vance"), AMBER), ("•", T("Lavrov + Marco Rubio", "Lavrov + Marco Rubio"), AMBER)], w=1.2, sync="published the photos"),
         K(card="tweet", who=T("Russian Embassy in Kenya", "Embaixada da Rússia no Quênia"), handle="@RusEmbKenya",
@@ -256,10 +260,10 @@ TIMELINE = [
         KEY("On paper", "THE REAL CLASH: ON PAPER", "No papel", "O VERDADEIRO CHOQUE: NO PAPEL"),
     ], "shots": [
         P(LULA_CLOSE[1], lower=(T("Luiz Inácio Lula da Silva", "Luiz Inácio Lula da Silva"), T("President of Brazil", "Presidente do Brasil"))),
-        C("lula-seated.mp4", 0.0, w=1.4, credit=WH, tag=TAG_ROOM, sync="Leaders rose to greet him"),
-        C("lula-seated.mp4", 3.0, w=1.2, cap=T("Sheinbaum and Takaichi rise. Lula stays seated.",
+        C("lula-seated.mp4", 0.0, crop=WH_CROP, w=1.4, credit=WH, tag=TAG_ROOM, sync="Leaders rose to greet him"),
+        C("lula-seated.mp4", 3.0, crop=WH_CROP, w=1.2, cap=T("Sheinbaum and Takaichi rise. Lula stays seated.",
                                                "Sheinbaum e Takaichi se levantam. Lula continua sentado."), tag=TAG_ROOM),
-        C("lula-seated.mp4", 6.0, w=1.2, tag=TAG_ROOM),
+        C("lula-seated.mp4", 6.0, crop=WH_CROP, w=1.2, tag=TAG_ROOM),
         P("coletiva-*", cap=T("Lula: he didn't see Trump walk past", "Lula: não viu Trump passar"), sync="didn't see Trump walk past"),
         K(card="list", title=T("Brazil – USA: background", "Brasil – EUA: contexto"), rows=[
             ("•", T("2025: 50% U.S. tariffs on Brazilian goods", "2025: tarifas americanas de 50%"), AMBER),
@@ -335,7 +339,7 @@ TIMELINE = [
         C("lavrov-arrival-mfa.mp4", 14.0, cap=T("RUSSIA: THE PHOTOS IT WANTED", "RÚSSIA: AS FOTOS QUE QUERIA"), tag=TAG_ARRIVAL),
         C("merz-x.mp4", 80.0, cap=T("EUROPE: FACE TO FACE WITH RUSSIA", "EUROPA: CARA A CARA COM A RÚSSIA"), tag=TAG_MERZ),
         C("zelensky-statement.mp4", 55, crop=UA_CROP, cap=T("UKRAINE: OUTSIDE THE ROOM", "UCRÂNIA: DO LADO DE FORA"), tag=TAG_UKR),
-        C("lula-seated.mp4", 2.0, cap=T("BRAZIL: SAID NO", "BRASIL: DISSE NÃO"), tag=TAG_ROOM),
+        C("lula-seated.mp4", 2.0, crop=WH_CROP, cap=T("BRAZIL: SAID NO", "BRASIL: DISSE NÃO"), tag=TAG_ROOM),
         P(FAMILY_WIDE[1], w=1.4),
         K(card="big", text=T("IN MIAMI, THE TABLE HAD A HEAD.", "EM MIAMI, A MESA TINHA CABECEIRA."), size=120, w=1.3),
     ]},

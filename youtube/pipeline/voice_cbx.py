@@ -90,7 +90,7 @@ def main():
     if not todo:
         print("nothing to do"); return
     import torch
-    torch.set_num_threads(os.cpu_count() or 4)
+    torch.set_num_threads(int(os.environ.get("CBX_THREADS", "2")))
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     if VOICE[a.lang] == "ref":  # EN: timbre from the synthetic reference clip; PT: Chatterbox's built-in voice
@@ -98,6 +98,8 @@ def main():
     sr = model.sr
     for bid, text, out, h in todo:
         t0 = time.time()
+        # short pauses (<= 0.4 s) are left to punctuation: tiny fragments make the model babble
+        text = re.sub(r'\s*<break time="0\.[1-4]s" />\s*', " ", text)
         parts = re.split(r'<break time="([\d.]+)s" />', text)
         chunks = []
         for i in range(0, len(parts), 2):
@@ -113,10 +115,10 @@ def main():
                     sc = check(w, sr, s, a.lang)
                     if best is None or sc > best[0]:
                         best = (sc, w)
-                    if sc >= 0.9:
+                    if sc >= 0.8:
                         break
                 sc, w = best
-                if sc < 0.9:
+                if sc < 0.8:
                     print(f"  ! {bid} best {sc:.2f}: {s}", flush=True)
                 # trim the model's leading/trailing near-silence, then a short natural gap
                 nz = np.nonzero(np.abs(w) > 0.01)[0]

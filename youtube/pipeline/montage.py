@@ -373,6 +373,46 @@ def render_shot(job):
     return out
 
 
+MUSIC_VOL = float(os.environ.get("MUSIC_VOL", "0.16"))  # bed level before ducking
+
+UNDER_SPEECH_DB = 20.0  # music this far below the narrator while he speaks
+UNDER_PAUSE_DB = 12.0   # and this far below his level in the gaps between phrases
+
+
+def duck_music(voice, music, out):
+    """Gain-ride the music bed against the narration so the voice always sits clearly on top."""
+    sr, hop = 48000, 2400  # 50 ms frames
+    v = pcm(voice, sr)
+    m = pcm(music, sr, 2)
+    n = min(len(v), len(m)) // hop
+    vr = np.sqrt((v[: n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9
+    mr = np.sqrt((m[: n * hop].mean(1).reshape(n, hop) ** 2).mean(1)) + 1e-9
+    mr = np.convolve(mr, np.ones(8) / 8, mode="same")  # music loudness over ~0.4 s, not transients
+    vdb = 20 * np.log10(vr)
+    speech = vdb > vdb.max() - 32
+    ref = np.median(vr[speech])  # the narrator's typical level
+    # speech region, opened 0.2 s before a phrase and held 0.5 s after it
+    sp = speech.copy()
+    for k in range(1, 11):
+        sp[:-k] |= speech[k:]
+    for k in range(1, 4):
+        sp[k:] |= speech[:-k]
+    # follow the narrator's momentary level too, so softly spoken words are not covered (floor: 12 dB under ref)
+    vs = np.convolve(vr, np.ones(6) / 6, mode="same")
+    lvl = np.clip(vs, ref * 10 ** (-12 / 20), ref)
+    target = np.where(sp, lvl * 10 ** (-UNDER_SPEECH_DB / 20), ref * 10 ** (-UNDER_PAUSE_DB / 20))
+    g = np.minimum(1.0, target / mr)
+    sm = np.empty_like(g); cur = g[0]
+    for i, x in enumerate(g):  # fast down (100 ms), slow up (700 ms)
+        cur += (x - cur) * (0.4 if x < cur else 0.07)
+        sm[i] = cur
+    gs = np.interp(np.arange(n * hop), np.arange(n) * hop + hop / 2, sm).astype(np.float32)
+    y = m[: n * hop] * gs[:, None]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", "-", out],
+                   input=y.tobytes(), check=True)
+    return out
+
+
 # ---------------------------------------------------------------- narration
 def parse_script(path):
     t = open(path).read()
@@ -470,7 +510,7 @@ def norm(s):
 
 def find_anchor(words, anchor):
     """Start time of the best fuzzy match of `anchor` in the word list (None if poor)."""
-    toks = [(norm(w)[0] if norm(w) else "", s) for w, s, _ in words]
+    toks = [(t, s) for w, s, _ in words for t in norm(w)]  # every token keeps its word's start time
     a = norm(anchor); n = len(a)
     best, bt = 0.0, None
     for i in range(len(toks)):
@@ -715,7 +755,8 @@ def main():
             else:
                 job["src"] = s["src"]; job["start"] = s.get("start", 0); job["crop"] = s.get("crop")
             jobs.append(job)
-            segs.append({"kind": "shot", "video": out, "secs": sd, "t": t})
+            segs.append({"kind": "shot", "video": out, "secs": sd, "t": t,
+                         "music": s.get("music") if s["_part"] == 0 else None})  # mood change inside a chapter
             t += sd; off += sd
         sfx += [(t_block + ka, "tick") for ka, _, _ in key_times]
         segs.append({"kind": "narr", "audio": mp3, "t": t_block, "music": item.get("music")})
@@ -745,7 +786,7 @@ def main():
     voice = os.path.join(build, f"voice_{tag}.wav")
     run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", fc, "-map", "[voice]", "-t", f"{t:.3f}", voice])
     # ---- music bed: one track per section, crossfaded, dipped under SOTs, later ducked under voice
-    marks = [(s["t"], s["music"]) for s in segs if s.get("music")]
+    marks = sorted(((s["t"], s["music"]) for s in segs if s.get("music")), key=lambda m: m[0])
     if not marks or marks[0][0] > 0:
         marks.insert(0, (0.0, edl.MUSIC_DEFAULT))
     dedup = []
@@ -756,7 +797,7 @@ def main():
     minputs, mfc, labels = [], "", []
     for i, (st, track) in enumerate(marks):
         en = marks[i + 1][0] if i + 1 < len(marks) else t
-        ln = en - st + 2.0
+        ln = en - st + 0.4  # old track fades out slowly (radio-style) and is gone as the next mood starts
         mp = os.path.join(ep, "assets", "music", track)
         a_ = pcm(mp, 8000)
         # skip a quiet intro: start where the track first reaches ~-10 dB of its average level
@@ -768,22 +809,22 @@ def main():
         minputs += ["-ss", f"{off:.2f}", "-stream_loop", "-1", "-i", mp]
         gain = -17.0 - 20 * math.log10(float(np.sqrt(np.mean(a_ ** 2))) + 1e-9)  # every track to the same loudness
         mfc += (f"[{i}:a]atrim=0:{ln:.2f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={gain:.1f}dB,"
-                f"afade=t=in:d=1.5,afade=t=out:st={ln-2.0:.2f}:d=2.0,adelay={int(st*1000)}|{int(st*1000)}[m{i}];")
+                f"afade=t=in:d=1.2,afade=t=out:st={max(0.5, ln-4.0):.2f}:d={min(4.0, ln-0.5):.2f},adelay={int(st*1000)}|{int(st*1000)}[m{i}];")
         labels.append(f"[m{i}]")
     dips = "".join(
         f",volume='1-0.75*clip((t-{s['t']-0.6:.2f})/0.6,0,1)*clip(({s['t']+s['secs']+0.6:.2f}-t)/0.6,0,1)':eval=frame"
         for s in segs if s["kind"] == "sot")
-    mfc += "".join(labels) + f"amix=inputs={len(labels)}:normalize=0,acompressor=threshold=0.06:ratio=3:attack=80:release=600:makeup=1.6,volume=0.22{dips}[mus]"
+    mfc += "".join(labels) + f"amix=inputs={len(labels)}:normalize=0,acompressor=threshold=0.06:ratio=3:attack=80:release=600:makeup=1.6,volume={MUSIC_VOL}{dips}[mus]"
     music = os.path.join(build, f"music_{tag}.wav")
     run(["ffmpeg", "-y", "-loglevel", "error", *minputs, "-filter_complex", mfc, "-map", "[mus]", "-t", f"{t:.3f}", music])
+    music = duck_music(voice, music, os.path.join(build, f"music_ducked_{tag}.wav"))
     # ---- sound effects
     fx = os.path.join(build, f"sfx_{tag}.wav")
     build_sfx(sfx, t, os.path.join(ep, "assets", "sfx"), fx)
     out = os.path.join(ep, "out"); os.makedirs(out, exist_ok=True)
     final = os.path.join(out, f"g20_{tag}.mp4")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", voice, "-i", music, "-i", fx, "-filter_complex",
-         "[1:a]asplit[v1][v2];[2:a][v1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck];"
-         "[v2][duck][3:a]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+         "[1:a][2:a][3:a]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
          "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final])
     with open(os.path.join(out, f"chapters_{LANG}.txt"), "w") as f:
         f.write(f"0:00 {cfg['intro']}\n")
