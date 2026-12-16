@@ -13,11 +13,11 @@
 ---
 ## BLOCO 01 — Abertura
 ---
-Miami. Dezembro de 2026. <break time="0.6s" />
-Os líderes das maiores economias do mundo se reúnem num resort de golfe que pertence ao homem que os recebe. <break time="0.8s" />
-Em dois dias, esta cúpula vai produzir acordos comerciais bilionários, <break time="0.4s" /> um confronto cara a cara entre a Alemanha e a Rússia, <break time="0.4s" /> um presidente que continua sentado, <break time="0.4s" /> uma garrafa de água de três dólares, <break time="0.4s" /> e uma declaração final que um dos maiores membros se recusou a assinar. <break time="1.0s" />
-E, no finalzinho, uma coletiva de imprensa em que o anfitrião perde a paciência: <break time="0.4s" /> "Me escute!" <break time="1.2s" />
-Isto é tudo o que aconteceu no G20 de Miami. <break time="0.5s" /> E por que isso importa.
+Veja tudo o que aconteceu no G20 de Miami. <break time="0.5s" />
+As maiores economias do mundo. <break time="0.3s" /> Dois dias. <break time="0.3s" /> Um resort de golfe, <break time="0.3s" /> que pertence ao homem que os recebe. <break time="0.8s" />
+Acordos comerciais bilionários. <break time="0.4s" /> Um confronto cara a cara entre a Alemanha e a Rússia. <break time="0.4s" /> Um presidente que continua sentado. <break time="0.4s" /> Uma garrafa de água de três dólares. <break time="0.4s" /> E uma declaração final que um dos maiores membros se recusou a assinar. <break time="0.8s" />
+E, no último dia, o anfitrião perde a paciência. <break time="0.4s" /> "Me escute!" <break time="1.0s" />
+Quem ganhou? <break time="0.3s" /> Quem perdeu? <break time="0.3s" /> E por que isso importa? <break time="0.6s" /> Vamos voltar ao começo.
 ---
 
 ## BLOCO 02 — O local e a conta
@@ -34,7 +34,7 @@ Até o senador republicano Thom Tillis chamou a escolha do local de "absurda".
 
 ## BLOCO 03 — A água de três dólares
 ---
-E então veio a água. <break time="0.8s" />
+Agora, a menor história da cúpula. <break time="0.5s" /> E a que mais se espalhou. <break time="0.8s" />
 Mais de mil jornalistas cobriram a cúpula. No centro de imprensa, não havia água de graça. Em vez disso: água engarrafada da marca Trump. <break time="0.4s" /> Três dólares a garrafa. <break time="0.6s" />
 Café: três dólares. Refrigerante: três dólares. <break time="0.5s" />
 Segundo relatos de quem estava lá, ainda havia uma taxa de serviço de vinte e seis por cento. E depois a tela de pagamento pedia gorjeta: <break time="0.4s" /> dezoito, vinte ou vinte e dois por cento. <break time="1.0s" />
@@ -64,13 +64,13 @@ No primeiro dia, Trump anunciou dois acordos comerciais. <break time="0.6s" />
 Com a Índia: um acordo-quadro que a Fox News calculou em mais de quinhentos bilhões de dólares em comércio, com uma tarifa americana de dezessete por cento sobre produtos indianos elegíveis. Alguns veículos falam em acordo provisório. <break time="0.8s" />
 Com o Vietnã: uma declaração conjunta que limita as tarifas americanas sobre importações vietnamitas a vinte por cento. <break time="0.6s" />
 Esse levantou suspeitas. Poucos dias antes, autoridades vietnamitas tinham aprovado os planos de uma Trump Tower de novecentos e vinte milhões de dólares em Hanói. Perguntado sobre isso, Trump disse: "Não tenho nada a ver com isso". <break time="1.0s" />
-E ainda havia a China. <break time="0.6s" /> Trump se reuniu de novo com Xi Jinping. A trégua comercial do ano passado expira em janeiro, e as duas maiores economias do mundo precisam de uma nova. <break time="0.8s" />
+Mas o encontro que realmente importava era com a China. <break time="0.6s" /> Trump se reuniu de novo com Xi Jinping. A trégua comercial do ano passado expira em janeiro, e as duas maiores economias do mundo precisam de uma nova. <break time="0.8s" />
 Na foto oficial, Xi ficou ao lado de Trump, na primeira fila. <break time="0.6s" /> Um sinal claro de com quem Washington queria conversar.
 ---
 
 ## BLOCO 06 — A volta da Rússia
 ---
-E então havia a Rússia. <break time="0.8s" />
+Agora, o convidado que a Europa não queria na foto. <break time="0.8s" />
 A Rússia foi representada pelo seu chanceler, Serguei Lavrov, o principal diplomata de Putin há mais de vinte anos. <break time="1.0s" />
 Apenas seis semanas antes, na reunião de chanceleres do G20 em Atlanta, diplomatas europeus se recusaram a aparecer na mesma foto que Lavrov. O anfitrião, Marco Rubio, cancelou a foto do grupo. <break time="0.8s" />
 A resposta de Lavrov: "Se o que mais importa para eles é como aparecem na foto de família, e quem está ao lado deles, bem, isso diz tudo". <break time="1.0s" />
@@ -108,7 +108,7 @@ Mesma cúpula. Dois mundos completamente diferentes.
 
 ## BLOCO 08 — O homem que não se levantou
 ---
-E então havia o Brasil. <break time="1.0s" />
+O Brasil teve o seu próprio momento. <break time="0.4s" /> Em silêncio. <break time="1.0s" />
 Depois do almoço do último dia, Trump atravessou a sala. Os líderes se levantaram para cumprimentá-lo. A mexicana Claudia Sheinbaum. A japonesa Sanae Takaichi. <break time="0.6s" />
 Luiz Inácio Lula da Silva, presidente do Brasil, continuou sentado. Cabeça baixa. Caneta na mão. <break time="1.0s" />
 Ele também tinha faltado ao jantar em Mar-a-Lago na noite anterior. <break time="0.8s" />
@@ -131,7 +131,7 @@ O maior país da América Latina disse não.
 
 ## BLOCO 10 — "Me escute!"
 ---
-E então veio a coletiva final. <break time="1.0s" />
+O último dia. <break time="0.4s" /> A coletiva final. <break time="1.0s" />
 A questão do dinheiro acompanhou esta cúpula desde o primeiro dia. O resort, os quartos, a água. <break time="0.6s" />
 Poucas semanas antes, o partido de Trump tinha perdido as eleições de meio de mandato, e os democratas prometeram investigar como as empresas do presidente ganham dinheiro. <break time="0.8s" />
 Kaitlan Collins, da CNN, perguntou exatamente sobre isso.

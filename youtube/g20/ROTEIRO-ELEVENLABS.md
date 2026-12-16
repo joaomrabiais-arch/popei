@@ -16,11 +16,11 @@
 ---
 ## BLOCO 01 — Cold open
 ---
-Miami. December 2026. <break time="0.6s" />
-The leaders of the world's biggest economies meet at a golf resort owned by the man hosting them. <break time="0.8s" />
-In two days, this summit will produce billion-dollar trade deals, <break time="0.4s" /> a face-to-face clash between Germany and Russia, <break time="0.4s" /> a president who stays in his chair, <break time="0.4s" /> a three-dollar bottle of water, <break time="0.4s" /> and a final declaration that one of the biggest members refused to sign. <break time="1.0s" />
-And at the very end, a press conference where the host loses his patience: <break time="0.4s" /> "Listen to me!" <break time="1.2s" />
-This is everything that happened at the G20 in Miami. <break time="0.5s" /> And why it matters.
+Here's everything that happened at the G20 in Miami. <break time="0.5s" />
+The world's biggest economies. <break time="0.3s" /> Two days. <break time="0.3s" /> One golf resort, <break time="0.3s" /> owned by the man hosting them. <break time="0.8s" />
+Billion-dollar trade deals. <break time="0.4s" /> A face-to-face clash between Germany and Russia. <break time="0.4s" /> A president who stays in his chair. <break time="0.4s" /> A three-dollar bottle of water. <break time="0.4s" /> And a final declaration that one of the biggest members refused to sign. <break time="0.8s" />
+Then, on the last day, the host loses his patience. <break time="0.4s" /> "Listen to me!" <break time="1.0s" />
+Who won? <break time="0.3s" /> Who lost? <break time="0.3s" /> And why does it matter? <break time="0.6s" /> Let's go back to the beginning.
 ---
 
 ## BLOCO 02 — The venue and the bill
@@ -37,7 +37,7 @@ Even Republican senator Thom Tillis called the choice of venue "absurd."
 
 ## BLOCO 03 — Three-dollar water
 ---
-And then there was the water. <break time="0.8s" />
+Now, the smallest story of the summit. <break time="0.5s" /> And the one that spread the fastest. <break time="0.8s" />
 More than a thousand journalists covered the summit. At the press center, there was no free water. Instead: Trump-branded bottled water. <break time="0.4s" /> Three dollars a bottle. <break time="0.6s" />
 Coffee: three dollars. Soft drinks: three dollars. <break time="0.5s" />
 According to reports from the ground, a twenty-six percent service charge was added on top. And then the payment screen asked for a tip: <break time="0.4s" /> eighteen, twenty, or twenty-two percent. <break time="1.0s" />
@@ -67,13 +67,13 @@ On the first day, Trump announced two trade agreements. <break time="0.6s" />
 With India: a framework that Fox News put at more than five hundred billion dollars in trade, with a seventeen percent U.S. tariff on eligible Indian goods. Some reports call it an interim pact. <break time="0.8s" />
 With Vietnam: a joint statement capping U.S. tariffs on Vietnamese imports at twenty percent. <break time="0.6s" />
 That one raised eyebrows. Just days earlier, Vietnamese officials had approved plans for a nine-hundred-and-twenty-million-dollar Trump Tower in Hanoi. Asked about it, Trump said: "I'm not involved in that." <break time="1.0s" />
-And then there was China. <break time="0.6s" /> Trump met Xi Jinping again. Their trade truce from last year expires in January, and the world's two biggest economies need a new one. <break time="0.8s" />
+But the meeting that really mattered was with China. <break time="0.6s" /> Trump met Xi Jinping again. Their trade truce from last year expires in January, and the world's two biggest economies need a new one. <break time="0.8s" />
 In the family photo, Xi stood right next to Trump, in the front row. <break time="0.6s" /> A clear sign of who Washington wanted to talk to.
 ---
 
 ## BLOCO 06 — Russia comes back
 ---
-And then there was Russia. <break time="0.8s" />
+Now, the guest Europe didn't want in the picture. <break time="0.8s" />
 Russia was represented by its foreign minister, Sergey Lavrov, Putin's top diplomat for more than twenty years. <break time="1.0s" />
 Just six weeks earlier, at the G20 foreign ministers' meeting in Atlanta, European diplomats had refused to stand in the same picture as Lavrov. The host, Marco Rubio, cancelled the group photo. <break time="0.8s" />
 Lavrov's response: "If what matters most to them is how they look in the family photo, and who is standing next to them, well, that says it all." <break time="1.0s" />
@@ -111,7 +111,7 @@ Same summit. Two completely different worlds.
 
 ## BLOCO 08 — The man who didn't stand up
 ---
-And then there was Brazil. <break time="1.0s" />
+Brazil had its own moment. <break time="0.4s" /> A silent one. <break time="1.0s" />
 After lunch on the final day, Trump walked through the room. Leaders rose to greet him. Mexico's Claudia Sheinbaum. Japan's Sanae Takaichi. <break time="0.6s" />
 Luiz Inácio Lula da Silva, President of Brazil, stayed in his seat. Head down. Pen in hand. <break time="1.0s" />
 He had also skipped the dinner at Mar-a-Lago the night before. <break time="0.8s" />
@@ -134,7 +134,7 @@ The largest country in Latin America said no.
 
 ## BLOCO 10 — "Listen to me!"
 ---
-And then came the final press conference. <break time="1.0s" />
+The last day. <break time="0.4s" /> The final press conference. <break time="1.0s" />
 The question of money had followed this summit from day one. The resort, the rooms, the water. <break time="0.6s" />
 Just weeks earlier, Trump's party had lost the midterm elections, and Democrats have promised to investigate how the president's businesses make money. <break time="0.8s" />
 CNN's Kaitlan Collins asked him about exactly that.

@@ -629,6 +629,10 @@ def main():
         b = blocks[bid]
         mp3 = os.path.join(audio_dir, cfg["audio"].format(bid))
         draft = os.path.join(build, f"draft_{bid}.mp3")
+        cbx = os.path.join(build, f"cbx_{bid}.mp3")
+        if not os.path.exists(mp3) and os.path.exists(cbx + ".md5") and \
+                open(cbx + ".md5").read() == hashlib.md5(b["text"].encode()).hexdigest():
+            mp3 = cbx  # Chatterbox narration (pipeline/voice_cbx.py), current with the script
         if not os.path.exists(mp3):
             if not os.path.exists(draft) or os.path.getmtime(draft) < os.path.getmtime(script):
                 kokoro_block(b["text"], draft, ep)
@@ -754,8 +758,14 @@ def main():
         en = marks[i + 1][0] if i + 1 < len(marks) else t
         ln = en - st + 2.0
         mp = os.path.join(ep, "assets", "music", track)
-        minputs += ["-stream_loop", "-1", "-i", mp]
         a_ = pcm(mp, 8000)
+        # skip a quiet intro: start where the track first reaches ~-10 dB of its average level
+        w_ = a_[: len(a_) // 4000 * 4000].reshape(-1, 4000)
+        r_ = np.sqrt((w_ ** 2).mean(1))
+        hot = np.nonzero(r_ > 0.3 * np.sqrt(np.mean(a_ ** 2)))[0]
+        off = max(0.0, hot[0] * 0.5 - 0.3) if len(hot) else 0.0
+        a_ = a_[int(off * 8000):]
+        minputs += ["-ss", f"{off:.2f}", "-stream_loop", "-1", "-i", mp]
         gain = -17.0 - 20 * math.log10(float(np.sqrt(np.mean(a_ ** 2))) + 1e-9)  # every track to the same loudness
         mfc += (f"[{i}:a]atrim=0:{ln:.2f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={gain:.1f}dB,"
                 f"afade=t=in:d=1.5,afade=t=out:st={ln-2.0:.2f}:d=2.0,adelay={int(st*1000)}|{int(st*1000)}[m{i}];")
@@ -763,7 +773,7 @@ def main():
     dips = "".join(
         f",volume='1-0.75*clip((t-{s['t']-0.6:.2f})/0.6,0,1)*clip(({s['t']+s['secs']+0.6:.2f}-t)/0.6,0,1)':eval=frame"
         for s in segs if s["kind"] == "sot")
-    mfc += "".join(labels) + f"amix=inputs={len(labels)}:normalize=0,volume=0.22{dips}[mus]"
+    mfc += "".join(labels) + f"amix=inputs={len(labels)}:normalize=0,acompressor=threshold=0.06:ratio=3:attack=80:release=600:makeup=1.6,volume=0.22{dips}[mus]"
     music = os.path.join(build, f"music_{tag}.wav")
     run(["ffmpeg", "-y", "-loglevel", "error", *minputs, "-filter_complex", mfc, "-map", "[mus]", "-t", f"{t:.3f}", music])
     # ---- sound effects

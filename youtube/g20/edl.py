@@ -60,7 +60,7 @@ STAYED = [("✕", T("China", "China"), RED), ("✕", T("France", "França"), RED
 
 TIMELINE = [
     # ------------------------------------------------------------------ 01 cold open
-    {"id": "01", "music": "Impact Prelude.mp3", "keys": [
+    {"id": "01", "music": "Five Armies.mp3", "keys": [
         KEY("billion-dollar trade deals", "BILLION-DOLLAR DEALS", "acordos comerciais bilionários", "ACORDOS BILIONÁRIOS"),
         KEY("between Germany and Russia", "GERMANY vs RUSSIA", "entre a Alemanha e a Rússia", "ALEMANHA x RÚSSIA"),
         KEY("stays in his chair", "HE STAYED SEATED", "continua sentado", "ELE NÃO SE LEVANTOU"),
@@ -80,10 +80,10 @@ TIMELINE = [
         C("collins-presser-AP.mp4", 41.0, end=43.8, w=1.1, cap=T("\"Listen to me!\"", "\"Me escute!\""), credit=AP, tag=TAG_PRESSER, sync="loses his patience"),
         P(FAMILY_WIDE[0], w=1.0),
         K(card="big", kicker=T("Miami · December 2026", "Miami · Dezembro de 2026"),
-          text=T("EVERYTHING THAT HAPPENED AT THE G20", "TUDO O QUE ACONTECEU NO G20"), size=116, w=1.2),
+          text=T("G20 MIAMI: THE FULL STORY", "G20 DE MIAMI: A HISTÓRIA COMPLETA"), size=116, w=1.2),
     ]},
     # ------------------------------------------------------------------ 02 venue + bill
-    {"id": "02", "chapter": T("The Venue and the Bill", "O Local e a Conta"), "music": "Investigations.mp3", "keys": [
+    {"id": "02", "chapter": T("The Venue and the Bill", "O Local e a Conta"), "music": "Mountain Emperor.mp3", "keys": [
         KEY("tried this once before", "HE TRIED IN 2019", "já tinha tentado isso antes", "ELE JÁ TENTOU EM 2019"),
         KEY("Germany, Italy and Argentina", "THEY PAID TO STAY", "Alemanha, Itália e Argentina", "ESTES PAGARAM PARA FICAR"),
         KEY("his own property", "HIS OWN GOLF RESORT", "a própria propriedade", "O PRÓPRIO RESORT DE GOLFE"),
@@ -111,7 +111,7 @@ TIMELINE = [
         K(card="big", kicker=T("Sen. Thom Tillis (R)", "Senador Thom Tillis (republicano)"), text=T("\"ABSURD\"", "\"ABSURDO\""), size=170),
     ]},
     # ------------------------------------------------------------------ 03 water
-    {"id": "03", "chapter": T("Three-Dollar Water", "A Água de Três Dólares"), "music": "Sneaky Snitch.mp3", "keys": [
+    {"id": "03", "chapter": T("Three-Dollar Water", "A Água de Três Dólares"), "music": "Crypto.mp3", "keys": [
         KEY("journalists covered the summit", "1,000+ JOURNALISTS", "jornalistas cobriram a cúpula", "+1.000 JORNALISTAS"),
         KEY("service charge", "+26% SERVICE CHARGE", "taxa de serviço", "+26% DE TAXA"),
         KEY("no free water", "NO FREE WATER", "não havia água de graça", "NADA DE ÁGUA GRÁTIS"),
@@ -130,7 +130,7 @@ TIMELINE = [
         C("maralago-dinner.mp4", 230, credit=HILL, tag=TAG_DINNER),
     ]},
     # ------------------------------------------------------------------ 04 guest list
-    {"id": "04", "chapter": T("Who Was In, Who Was Out", "Quem Entrou e Quem Ficou de Fora"), "music": "Dark Times.mp3", "keys": [
+    {"id": "04", "chapter": T("Who Was In, Who Was Out", "Quem Entrou e Quem Ficou de Fora"), "music": "Gathering Darkness.mp3", "keys": [
         KEY("open to peace", "PUTIN: \"OPEN TO PEACE\"", "aberta à paz", "PUTIN: \"ABERTO À PAZ\""),
         KEY("from Poland to Vietnam", "17 GUESTS INVITED", "da Polônia ao Vietnã", "17 CONVIDADOS"),
         KEY("wasn't invited", "SOUTH AFRICA: OUT", "não foi convidada", "ÁFRICA DO SUL: FORA"),
@@ -155,7 +155,7 @@ TIMELINE = [
         P("sessao2-*"),
     ]},
     # ------------------------------------------------------------------ 05 deals
-    {"id": "05", "chapter": T("The Deals", "Os Acordos"), "music": "Hiding Your Reality.mp3", "keys": [
+    {"id": "05", "chapter": T("The Deals", "Os Acordos"), "music": "Stay the Course.mp3", "keys": [
         KEY("tariff on eligible Indian goods", "17% TARIFF", "sobre produtos indianos elegíveis", "TARIFA DE 17%"),
         KEY("expires in January", "TRUCE ENDS IN JANUARY", "expira em janeiro", "TRÉGUA ACABA EM JANEIRO"),
         KEY("With India", "U.S. – INDIA DEAL", "Com a Índia", "ACORDO EUA – ÍNDIA"),
@@ -232,7 +232,7 @@ TIMELINE = [
         (0.0, 8.0, T("\"You are not fighting Nazis in Ukraine, nor are we Nazis.\"",
                      "\"Vocês não estão lutando contra nazistas na Ucrânia. E nós também não somos nazistas.\"")),
     ]},
-    {"id": "07C", "music": "Lightless Dawn.mp3", "keys": [
+    {"id": "07C", "music": "Long Note Four.mp3", "keys": [
         KEY("one person who could end the killing", "\"ONE PERSON COULD END IT\"", "uma pessoa que poderia acabar", "\"UMA PESSOA PODE ACABAR COM ISSO\""),
         KEY("sat and listened", "LAVROV: SILENCE", "ficou sentado, ouvindo", "LAVROV: SILÊNCIO"),
         KEY("He doesn't listen", "\"HE DOESN'T LISTEN\"", "Ele não escuta", "\"ELE NÃO ESCUTA\""),
@@ -267,7 +267,7 @@ TIMELINE = [
         P(LULA_CLOSE[0]),
     ]},
     # ------------------------------------------------------------------ 09 declaration
-    {"id": "09", "chapter": T("The Doral Declaration", "A Declaração de Doral"), "music": "Ossuary 6 - Air.mp3", "keys": [
+    {"id": "09", "chapter": T("The Doral Declaration", "A Declaração de Doral"), "music": "Impact Andante.mp3", "keys": [
         KEY("Strait of Hormuz", "SHIPPING ROUTES", "Estreito de Ormuz", "ROTAS MARÍTIMAS"),
         KEY("counts as an official G20 statement", "OFFICIAL OR NOT?", "declaração oficial do G20", "OFICIAL OU NÃO?"),
         KEY("Here's what's in it", "WHAT'S IN IT", "Veja o que está nela", "O QUE ESTÁ NELA"),
@@ -326,7 +326,7 @@ TIMELINE = [
         P(FAMILY_WIDE[3]),
     ]},
     # ------------------------------------------------------------------ 11 who got what
-    {"id": "11", "chapter": T("Who Got What", "Quem Ganhou o Quê"), "music": "Sovereign.mp3", "keys": [
+    {"id": "11", "chapter": T("Who Got What", "Quem Ganhou o Quê"), "music": "Echoes of Time v2.mp3", "keys": [
         KEY("And on the other side", "AND THE OTHER SIDE?", "E do outro lado", "E DO OUTRO LADO?"),
         KEY("the table had a head", "ONE MAN AT THE HEAD", "a mesa tinha cabeceira", "UM HOMEM NA CABECEIRA"),
     ], "shots": [
@@ -340,7 +340,7 @@ TIMELINE = [
         K(card="big", text=T("IN MIAMI, THE TABLE HAD A HEAD.", "EM MIAMI, A MESA TINHA CABECEIRA."), size=120, w=1.3),
     ]},
     # ------------------------------------------------------------------ 12 outro
-    {"id": "12", "music": "Sovereign.mp3", "tail": 2.5, "keys": [
+    {"id": "12", "music": "Echoes of Time v2.mp3", "tail": 2.5, "keys": [
         KEY("passes to the United Kingdom", "2027: UK PRESIDENCY", "passa para o Reino Unido", "2027: REINO UNIDO"),
         KEY("about to run the room", "NEXT: THE UK", "prestes a comandar a sala", "PRÓXIMO: REINO UNIDO"),
         KEY("subscribe", "SUBSCRIBE", "inscreva-se", "INSCREVA-SE"),
