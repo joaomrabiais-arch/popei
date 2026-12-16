@@ -1,132 +1,179 @@
-# Roteiro para o ElevenLabs — Episódio: G20 Miami
+# Roteiro para o ElevenLabs — G20 Miami (v2, mais dramático)
 
-**Título (EN):** The Man Who Didn't Stand Up: Lula vs Trump at the Miami G20
-**Duração estimada:** cerca de 12 minutos (~1 600 palavras + pausas)
+**Título (EN), opções:**
+1. Trump's G20: The Snub, The Photo, and The Russian Who Laughed Last
+2. The Strangest G20 Ever: What Really Happened at Trump's Golf Resort
+3. Inside Trump's G20: Who Got Humiliated, Who Won, and Why
+
+**Duração estimada:** ~14 minutos (~1 930 palavras + pausas; ~14 000 caracteres)
 
 **Como usar no ElevenLabs**
-- Modelo: *Eleven Multilingual v2*. Voz: grave e de documentário (ex.: "Daniel" ou "Brian"). Stability ~45 %, Similarity ~80 %, Style ~15 %.
-- As marcas `<break time="1.0s" />` são pausas dramáticas que o ElevenLabs lê como silêncio. Deixa-as no texto.
-- Gera **um ficheiro por bloco** (BLOCO 01, 02…). Copia só o texto entre as linhas `---` e dá a cada MP3 o nome do bloco (`01.mp3`, `02.mp3`…). Assim encaixo cada parte nas imagens certas e consigo corrigir um bloco sem refazer o resto.
-- Se o teu plano tiver limite de caracteres: o total ronda os 9 300.
+- Modelo: *Eleven Multilingual v2* (ou v3, se tiveres). Voz grave de documentário (ex.: "Daniel", "Brian" ou "Adam"). Stability ~40 %, Similarity ~80 %, Style ~20 %.
+- `<break time="1.0s" />` = pausa dramática. Deixa-as ficar.
+- **Um MP3 por bloco** (`01.mp3` … `12.mp3`): copia só o texto entre as linhas `---`.
+- Total: cerca de 14 000 caracteres.
 
 ---
 ## BLOCO 01 — Cold open
 ---
-December fifteenth, 2026. Trump National Doral, Miami. <break time="0.6s" />
-The President of the United States walks into a room full of world leaders. One by one, they rise from their chairs. They smile. They reach out their hands. <break time="1.0s" />
-All of them except one. <break time="1.2s" />
-Luiz Inácio Lula da Silva, the President of Brazil, stays in his seat. Head down. Pen in hand. Writing. <break time="0.8s" />
-Hours later, Brazil would become the only country at the table to reject the summit's final declaration. <break time="0.8s" />
-Lula says it was nothing. "Honestly," he told reporters, "I didn't see him." <break time="1.0s" />
-But in the world of power, nothing is ever nothing. And to understand what really happened in that room, you have to understand the most unusual G20 summit ever held.
+Miami. December 2026. <break time="0.6s" />
+Twenty of the most powerful people on Earth gather at a golf resort owned by the man hosting them. <break time="0.8s" />
+In three days, this summit will produce three images the world won't forget. <break time="0.8s" />
+One. The President of Brazil stays in his chair while the President of the United States walks past him. <break time="0.8s" />
+Two. Russia's foreign minister, whose country is at war in Europe, laughs and chats with America's Vice President and Secretary of State. And Moscow publishes the photos with a mocking caption: <break time="0.4s" /> "Isolation of Russia in process." <break time="1.0s" />
+Three. The President of the United States, at his final press conference, raises his voice at a reporter: <break time="0.4s" /> "Listen to me! There's no corruption from me." <break time="1.2s" />
+This is the story of the strangest G20 in history. Who was humiliated. Who was rewarded. <break time="0.5s" /> And who quietly won.
 ---
 
-## BLOCO 02 — The summit at a golf resort
+## BLOCO 02 — His house, his rules
 ---
-Every year, the G20 brings together the world's largest economies. Twenty seats at the table. Together, they represent most of the world's economic output and most of its population. <break time="0.5s" />
-Normally, the host country picks a convention center or a capital city. This time, the host picked his own golf resort. <break time="0.8s" />
-Back in 2019, during his first term, Trump tried to hold the G7 at this same property: Trump National Doral. The backlash was so strong, from both parties, that he backed down. <break time="0.6s" />
-In 2026, he didn't back down. <break time="0.8s" />
-The White House insisted the resort would host everything "at cost," and would make no profit. Critics weren't convinced. A watchdog group, CREW, sued the State Department and the Secret Service for records on how Doral was chosen.
+Every year, the G20 brings together the world's biggest economies. Normally, the host picks a capital city or a convention center. <break time="0.6s" />
+This time, the host picked his own property: Trump National Doral. <break time="0.8s" />
+If that sounds familiar, it's because he tried this before. In 2019, during his first term, Trump announced the G7 would be held here. The outrage, from Democrats and Republicans alike, was so loud that he backed down. <break time="0.8s" />
+Seven years later, nobody stopped him. <break time="0.8s" />
+The White House says the resort hosted the summit "at cost": no profit. But according to CNN, a foreign delegation official said rooms cost between four hundred and nine hundred dollars a night. The Washington Post reported that delegations were offered five rooms each at the resort. And some of the biggest players, including China, France and India, reportedly chose to book their main accommodation somewhere else. <break time="1.0s" />
+And while leaders discussed the world economy, another question hung over the resort. During the same summit, Trump signed a trade deal with Vietnam, just days after Vietnamese officials approved plans for a nine-hundred-and-twenty-million-dollar Trump Tower in Hanoi. <break time="0.6s" />
+Trump's answer? "I'm not involved in that. I haven't even seen a picture of it."
 ---
 
 ## BLOCO 03 — Three-dollar water
 ---
-And then there was the water. <break time="0.6s" />
-Journalists covering the summit arrived at the press center and discovered there was no free tap water. Instead, there was bottled water, with Trump branding, for three dollars a bottle. Coffee, tea and soft drinks: three dollars. Even the coffee sleeves carried the Trump Hotels logo, according to reporters on site. <break time="0.8s" />
-It sounds like a small story. A few dollars. A few bottles. <break time="0.6s" />
-But for many observers, it captured the summit perfectly. This wasn't just the United States hosting the world. <break time="0.5s" />
-It was Donald Trump hosting the world, on his property, by his rules.
+And then there was the water. <break time="0.8s" />
+Journalists arriving at the press center found no free water on offer. Instead: Trump-branded bottled water. <break time="0.4s" /> Three dollars a bottle. <break time="0.6s" />
+Coffee: three dollars. Soft drinks: three dollars. <break time="0.5s" />
+According to reports from the ground, a twenty-six percent service charge was added on top. And then the payment screen asked for a tip: <break time="0.4s" /> eighteen, twenty, or twenty-two percent. <break time="1.0s" />
+A tip. <break time="0.5s" /> On a bottle of water. <break time="0.5s" /> At a summit of world leaders. <break time="1.0s" />
+A New York Times correspondent posted about it, and it went viral. And reporters noticed something else: inside the summit room, the leaders had their own, much fancier-looking blue bottles. <break time="0.8s" />
+It's a small story. A few dollars. But for the reporters covering it, it summed up the whole event. <break time="0.6s" />
+This wasn't just America hosting the world. It was Donald Trump hosting the world, on his property, by his rules.
 ---
 
 ## BLOCO 04 — The guest list
 ---
-And Trump's rules started with the guest list. <break time="0.8s" />
-South Africa, a founding member of the G20, was not invited at all. Trump had announced back in November 2025 that South Africa would be shut out of the 2026 summit. Its president, Cyril Ramaphosa, stayed home. <break time="0.6s" />
-Ukraine wasn't invited either. Asked about Volodymyr Zelenskyy, Trump was blunt: "Zelenskyy is not a member of the G20." <break time="0.8s" />
-But Vladimir Putin got a seat, of sorts. Russia's president addressed the summit by video, telling world leaders that Moscow was open to peace in Ukraine, on Russia's terms. <break time="0.6s" />
-And China's Xi Jinping got something even rarer: a one-on-one dinner with Trump, with artificial intelligence on the agenda. <break time="1.0s" />
-So picture the room. The leader of Russia, welcome on screen. The leader of China, welcome at dinner. The leader of South Africa, not welcome at all. <break time="0.8s" />
-This was a summit where the host decided who belonged in the world's most important club. And one man in that room had very personal reasons to resent the host.
+And his rules began with the guest list. <break time="1.0s" />
+South Africa, a founding member of the G20, wasn't invited at all. Trump had announced back in November 2025 that South Africa would be shut out. Its seat stayed empty. <break time="0.8s" />
+Vladimir Putin, on the other hand, was invited. <break time="0.6s" />
+Putin hasn't attended a G20 in person since 2019. So he addressed the leaders by video, and used his time to defend the war in Ukraine. <break time="1.0s" />
+And Ukraine's president? <break time="0.6s" /> Volodymyr Zelenskyy was not invited. <break time="0.8s" />
+Trump's explanation was simple: "Russia is a member of the G20." Ukraine is not. Secretary of State Marco Rubio called the G20 an economic gathering of the world's largest economies, plus guests the United States chooses to invite. <break time="0.8s" />
+But the United States invited several other countries that are not members. Just not Ukraine. <break time="0.6s" />
+Zelenskyy had his own theory: that Washington left him out because it feared Russia would boycott if he came. <break time="0.8s" />
+One European official put it more bluntly: "It is difficult for us to understand why Ukraine was not invited." <break time="1.0s" />
+And there's precedent. In 2022, Indonesia invited Zelenskyy to the G20 in Bali, with Russia in the room. Ukraine had a voice then. <break time="0.6s" /> In Miami, it had none.
 ---
 
-## BLOCO 05 — The moment
+## BLOCO 05 — The family photo
 ---
-Let's go back to the moment. <break time="0.8s" />
-The footage, filmed inside the summit, shows Trump entering. Leaders stand and greet him. Lula remains seated, writing, as if revising his speech. <break time="0.6s" />
-Brazilian media exploded. Some outlets called it a deliberate snub. Others pointed out that the video never shows Trump actually offering his hand. Even some Brazilian reporters admitted the images don't prove whether Lula chose to stay seated, or simply didn't notice. <break time="0.8s" />
-Lula's own explanation was simple: he was focused on his speech. He didn't see Trump come in. <break time="1.0s" />
-Maybe that's true. <break time="0.6s" />
-But here's the problem. This wasn't the first time. <break time="0.8s" />
-Six months earlier, at the G7 summit in Évian, France, the two men stood for the official family photo and never once acknowledged each other. Later that night they exchanged a brief greeting. Lula answered with a nod. <break time="0.6s" />
-The next morning, Trump walked up to him and said: "Good job." <break time="1.0s" />
-To understand why these two presidents can barely share a room, you need to go back to 2025.
----
-
-## BLOCO 06 — The Bolsonaro war
----
-In 2025, Brazil put its former president on trial. <break time="0.6s" />
-Jair Bolsonaro, the right-wing populist who led Brazil from 2019 to 2022, was accused of plotting a coup to stay in power after losing the election to Lula. He was convicted, and sentenced to twenty-seven years in prison. <break time="0.8s" />
-Bolsonaro had been one of Trump's closest allies in Latin America. And Trump did not stay quiet. <break time="0.6s" />
-In mid-2025, he raised tariffs on Brazilian goods to fifty percent, explicitly linking them to Bolsonaro's prosecution. Washington also sanctioned Alexandre de Moraes, the Supreme Court justice overseeing the case. <break time="0.8s" />
-Lula called it what he saw: interference in Brazil's courts. He compared the tariffs to blackmail. <break time="1.0s" />
-For a while, it looked like the two might patch things up. A brief encounter at the United Nations. A meeting in Malaysia that Lula called "surprisingly good." <break time="0.6s" />
-But then came 2026, and Brazil's election.
+Then came the family photo. <break time="1.0s" />
+It's the most choreographed moment of any summit. Every leader is placed on a mark. And the host has a big say in who stands where. <break time="0.8s" />
+Look at the front row. <break time="0.6s" />
+In the center: Donald Trump. <break time="0.4s" /> On his right, Xi Jinping of China. <break time="0.4s" /> On his left, Recep Tayyip Erdoğan of Turkey. <break time="0.4s" /> Just behind him, Argentina's Javier Milei, Trump's closest ally in Latin America. <break time="1.0s" />
+Now look at the back. <break time="0.8s" />
+Britain's Prime Minister, Andy Burnham, leader of America's so-called "special relationship," stood three rows behind Trump, between the European Commission's Ursula von der Leyen and Japan's Prime Minister. <break time="0.6s" />
+According to Al Jazeera, leaders from Canada, Australia, Italy, Japan and the European Commission, America's traditional democratic allies, were pushed to the back two rows. <break time="1.0s" />
+Now, to be fair, photo order can depend on protocol and seniority, and Burnham is new in the job. <break time="0.6s" />
+But here's what's hard to ignore: <break time="0.4s" /> Trump's rival, China, got the best spot in the picture. <break time="0.6s" /> America's oldest ally got one of the worst. <break time="1.0s" />
+In Trump's world, the front row isn't for friends. <break time="0.5s" /> It's for power.
 ---
 
-## BLOCO 07 — The election Trump watched
+## BLOCO 06 — The Russian who laughed last
 ---
-Lula's opponent in 2026 was another Bolsonaro: Flávio, the former president's son. <break time="0.6s" />
-In May, Flávio Bolsonaro was received at the White House. He promised that, if he won, Brazil would join Trump's new security initiative for the region, the "Shield of the Americas." <break time="0.8s" />
-That summer, new US tariffs hit Brazilian goods. Lula's campaign gave them a nickname: "TariFlávio," accusing the Bolsonaro family of lobbying Washington to punish their own country. Flávio, for his part, asked the Trump administration to delay the tariffs until after the vote. <break time="1.0s" />
-In the first round, Flávio Bolsonaro finished ahead by more than two million votes. On the eve of the runoff, the major polls showed him narrowly in front. <break time="0.8s" />
-And then, on October twenty-fifth, Lula won. <break time="0.6s" />
-Fifty-one point eight percent, to forty-eight point two. A margin of about four point four million votes. The first candidate since 1989 to lose the first round and win the presidency. <break time="1.0s" />
-So when Lula walked into Doral in December, it was his first major summit since defeating the candidate Trump had welcomed to the White House. <break time="0.8s" />
-Now watch that moment again. And ask yourself whether he really didn't see him.
----
-
-## BLOCO 08 — The declaration
----
-The handshake was only the first act. The real fight came at the end. <break time="0.8s" />
-Trump closed the summit with what he called the "Doral Declaration." It focused on economic growth, affordable energy, new technology and stronger supply chains. <break time="0.6s" />
-But it was just as notable for what it left out. <break time="0.6s" />
-There was no mention of Russia's war in Ukraine. <break time="0.5s" />
-And for the first time, no mention of climate change. <break time="1.0s" />
-Most members went along with it. Brazil did not. <break time="0.8s" />
-Brazil's foreign ministry refused to recognize the text as a leaders' declaration. It cited three reasons: the silence on climate, the exclusion of South Africa, and its objections to the wording on forced labor. <break time="0.6s" />
-Lula's verdict was brutal. He called the document "inoperative," and, according to Brazilian press reports, "pompous." <break time="0.6s" />
-International decisions, he said, have to be put into practice, not piled up on paper.
+And one country wasn't in the photo at all. <break time="0.8s" />
+Russia was represented by its foreign minister, Sergey Lavrov, Putin's top diplomat for more than twenty years. <break time="1.0s" />
+Just six weeks earlier, at the G20 foreign ministers' meeting in Atlanta, European diplomats had refused to stand in the same picture as Lavrov. The host, Marco Rubio, cancelled the group photo entirely rather than force the issue. <break time="1.0s" />
+Lavrov's response back then was pure mockery: "If what matters most to them is how they look in the family photo, and who is standing next to them, well, that says it all." <break time="1.0s" />
+Now fast-forward to Miami. <break time="0.6s" />
+Lavrov stepped off his plane in a brown polo shirt and jeans. Waiting for him on the tarmac: an American honor guard, standing beside the flag of the Russian Federation. <break time="0.6s" />
+It's standard protocol for an arriving delegation. But when the video spread online, Trump's critics called it "just disgusting." <break time="1.0s" />
+On the first night, Trump hosted a dinner at Mar-a-Lago. And the next morning, Russian state media published the pictures. <break time="0.8s" />
+Lavrov, chatting with Vice President JD Vance. <break time="0.4s" /> Lavrov with Marco Rubio, the same Rubio who had scrapped the Atlanta photo. <break time="0.4s" /> Other pictures showed Elon Musk and Trump's special envoy, Steve Witkoff. <break time="1.0s" />
+Then Russia's embassy in Kenya posted them online, with five words: <break time="0.6s" /> "Isolation of Russia in process." <break time="1.2s" />
+For Moscow, it was a propaganda gift. The country Europe had spent years trying to isolate was smiling, at the American president's private club, with the American president's top team. <break time="0.8s" />
+But inside the summit room, the mood was very different.
 ---
 
-## BLOCO 09 — Why Lula did it
+## BLOCO 07 — "You are not fighting Nazis"
 ---
-So why would the leader of a country facing American tariffs pick this fight? <break time="0.8s" />
-Reason one: home. Lula had just won the hardest election of his career, against a family backed by Washington. Standing up to Trump plays very well in Brazil. Bowing to him does not. <break time="0.6s" />
-Reason two: climate. Brazil hosted the UN climate summit, COP30, in the Amazon city of Belém in 2025. Climate is Brazil's diplomatic brand. A G20 text that erases the word was never going to carry Brazil's signature. <break time="0.6s" />
-Reason three: the Global South. By defending South Africa, a fellow BRICS member, Lula presented Brazil as the voice of the countries Trump left outside the room. <break time="1.0s" />
-And Trump's side of the game? <break time="0.6s" />
-For Trump, Brazil was not the priority. The priorities were Xi and Putin: trade with China, and a deal on Ukraine. A summit on his own turf, with his own guest list and his own declaration, showed that the United States could set the agenda alone. <break time="0.6s" />
-Nineteen members signing his text, by some counts, was a win. One dissenter was a footnote. <break time="0.8s" />
-Unless that footnote is the largest country in Latin America.
----
-
-## BLOCO 10 — What it means
----
-Take a step back, and the picture is bigger than two men and one handshake. <break time="0.8s" />
-The G20 was built on a simple idea: the world's big economies sit at one table and agree on what they can. <break time="0.6s" />
-In Miami, that idea cracked. A founding member was locked out. A war was left out of the final text. Climate disappeared. And the one leader who objected was dismissed as the man who didn't stand up. <break time="1.0s" />
-For middle powers like Brazil, India and Indonesia, the question is now very practical. Do you stand up when the most powerful man in the room walks in? <break time="0.6s" />
-Or do you stay seated, and pay the price? <break time="1.0s" />
-Lula made his choice. Brazil still depends heavily on trade with the United States, and that choice could cost it. <break time="0.8s" />
-Or it could make him the face of every country that's tired of being told where to sit.
+At the main table, Germany's Chancellor Friedrich Merz sat across from Lavrov. <break time="0.8s" />
+Russia has long claimed it is fighting "Nazis" in Ukraine. Merz looked at the Russian delegation and answered: <break time="0.6s" /> "You are not fighting Nazis in Ukraine. Nor are we Nazis." <break time="1.0s" />
+And then, according to reports, he asked: "How many more soldiers will you sacrifice for this senseless war?" <break time="1.0s" />
+Britain's Burnham, the man at the back of the photo, was just as direct: "There is one person who could end the killing now, and that is Vladimir Putin." <break time="0.8s" />
+Putin's reply came by video. He defended the invasion and rejected the criticism. <break time="0.6s" />
+Afterwards Merz summed it up in three words: <break time="0.4s" /> "He doesn't listen." <break time="1.2s" />
+So picture the contradiction. At night, laughter and photos at Mar-a-Lago. By day, Europe's leaders accusing Russia, face to face, of a senseless war. <break time="0.8s" />
+Same summit. Two completely different worlds.
 ---
 
-## BLOCO 11 — Outro
+## BLOCO 08 — The man who didn't stand up
 ---
-One thing is certain. <break time="0.6s" />
-At Doral, the world's leaders didn't just negotiate trade, war and technology. They showed us, in a single gesture, who is willing to play by the host's rules, <break time="0.5s" /> and who is not. <break time="1.0s" />
-The handshake that never happened may turn out to be one of the most important images of 2026. <break time="0.8s" />
-If you want to understand the power games behind the headlines, from Washington to Beijing to Brasília, subscribe. <break time="0.5s" />
+And then there was Brazil. <break time="1.0s" />
+After lunch on the final day, Trump walked through the room. Leaders rose to greet him. Mexico's Claudia Sheinbaum. Japan's Sanae Takaichi. <break time="0.6s" />
+Luiz Inácio Lula da Silva, President of Brazil, stayed in his seat. Head down. Pen in hand. <break time="1.0s" />
+Lula's explanation: "Honestly, I didn't see him." <break time="0.8s" />
+Maybe. But these two men have history. <break time="0.6s" />
+In 2025, Brazil convicted Trump's ally, former president Jair Bolsonaro, of plotting a coup, and sentenced him to twenty-seven years. Trump responded with fifty percent tariffs on Brazilian goods and sanctions on the judge in charge of the case. Lula called it blackmail. <break time="0.8s" />
+Then, in 2026, Bolsonaro's son Flávio ran against Lula, and was welcomed at the White House. <break time="0.6s" />
+On October twenty-fifth, Lula won. Fifty-one point eight percent to forty-eight point two. <break time="1.0s" />
+So when Lula sat at Trump's table in December, it was his first major summit since beating the candidate Trump had welcomed to Washington. <break time="0.8s" />
+Did he really not see him? <break time="0.6s" /> You decide.
+---
+
+## BLOCO 09 — The declaration Brazil refused
+---
+The seat was only the first act. <break time="0.8s" />
+Trump closed the summit with what he called the "Doral Declaration": growth, cheap energy, technology, supply chains. <break time="0.6s" />
+But look at what's missing. <break time="0.6s" /> No mention of the war in Ukraine. <break time="0.5s" /> And no mention of climate change. <break time="1.0s" />
+Brazil refused to recognize the text as a leaders' declaration. It cited the silence on climate, the exclusion of South Africa, and the wording on forced labor. <break time="0.8s" />
+Lula's verdict: <break time="0.4s" /> "After eighteen years, this is the first G20 summit to ignore climate change." He called the document "inoperative." <break time="1.0s" />
+For Trump, it barely mattered. His priorities in Miami were Xi and Putin: trade with China, and a deal on Ukraine on his terms. <break time="0.6s" />
+One dissenter was a footnote. <break time="0.6s" /> Unless that footnote is the largest country in Latin America.
+---
+
+## BLOCO 10 — "You're a corrupt person"
+---
+By the second day, even the host seemed to be running out of energy. <break time="0.6s" />
+Cameras at the round table caught Trump appearing to close his eyes for long stretches, seated next to Turkey's Erdoğan. The clips spread across social media within minutes. <break time="1.0s" />
+The same man who once mocked Joe Biden for falling asleep on camera. <break time="1.0s" />
+And then came the final press conference. <break time="1.0s" />
+Just weeks earlier, Trump's party had lost the midterm elections. Democrats will control both chambers of Congress in January, and they've promised to investigate how Trump and his circle make money from the presidency. Corruption was one of voters' top concerns. <break time="0.8s" />
+CNN's Kaitlan Collins asked about exactly that: a summit for the world's leaders, at the president's own resort. <break time="1.0s" />
+Trump raised his voice. <break time="0.4s" /> "Listen to me!" <break time="0.6s" /> "There's no corruption from me. I'm not a corrupt person." <break time="0.6s" />
+Then he turned it around. "You're a corrupt person, because you only do fake news." <break time="1.0s" />
+The hotel costs? "Peanuts a day." <break time="0.4s" /> "I don't want to make any money. I don't have to make any money. It was the best location." <break time="0.6s" />
+And, he added, "Everyone's happy. They all said, 'This is the nicest place we've ever stayed at.'" <break time="1.2s" />
+Some of those guests had booked their rooms somewhere else.
+---
+
+## BLOCO 11 — Who won?
+---
+So, who won the Miami G20? <break time="1.0s" />
+China. Xi Jinping got the place of honor in the photo, and a private dinner with the American president. <break time="0.6s" />
+Russia. Putin got a stage without leaving Moscow, and Lavrov got the pictures the Kremlin wanted. <break time="0.6s" />
+Trump. His resort, his guest list, his declaration, on his terms. <break time="1.0s" />
+And the losers? <break time="0.6s" />
+Ukraine, left outside the room. South Africa, an empty chair. Europe, at the back of the photo. And Brazil, which said no, and may pay for it in trade. <break time="1.0s" />
+The G20 was built on one idea: the world's biggest economies sit at one table, as equals. <break time="0.6s" />
+In Miami, the table had a head. <break time="0.8s" /> And everyone could see who was sitting at it.
+---
+
+## BLOCO 12 — Outro
+---
+Next year, the G20 passes to the United Kingdom. London has already said it will use the presidency to increase pressure on Moscow. <break time="0.6s" />
+The man Trump put at the back of the photo is about to run the room. <break time="1.0s" />
+If you want to understand the power games behind the headlines, from Washington to Moscow to Beijing to Brasília, subscribe. <break time="0.6s" />
 Because the next move is already being made.
 ---
+
+## Fontes verificadas (16 dez 2026)
+- AP via Yahoo — Trump "Listen to me!", "You're a corrupt person", "peanuts", Vietnam Trump Tower: https://ca.news.yahoo.com/trump-says-no-corruption-asked-013912765.html
+- The Hill via Yahoo — fotos TASS de Lavrov com Vance/Rubio/Witkoff/Musk, Embaixada no Quénia, Burnham "one person who could end the killing": https://www.yahoo.com/news/politics/articles/russia-shares-photos-lavrov-chatting-154110862.html
+- Al Jazeera — foto de família, Burnham atrás, aliados democráticos nas duas últimas filas: https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back
+- Japan Times / SCMP — Xi ao lado de Trump: https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/
+- Latin Times — Rubio cancela a foto em Atlanta (30–31 out 2026): https://www.latintimes.com/rubio-cancels-g20-photo-lavrov-600740
+- Merz/Lavrov "Nazis": https://www.yahoo.com/news/articles/germanys-merz-urges-russia-end-131033794.html · https://www.bluewin.ch/en/news/merz-criticizes-putin-he-doesn-t-listen-li.3711567 · https://unn.ua/en/news/a-russian-soldier-lives-less-than-half-an-hour-at-the-front-merz-criticized-putin-and-lavrov-at-the-g20-summit
+- Putin por vídeo / Zelensky não convidado: https://english.nv.ua/nation/trump-announces-putin-will-join-miami-g20-summit-via-zoom-zelenskyy-not-invited-50667654.html · https://meduza.io/en/news/2026/12/07/zelensky-says-he-hasn-t-been-invited-to-the-g20-summit-in-miami-putin-was-invited-but-he-isn-t-going
+- Preços dos quartos, água a $3, taxa de 26 %, gorjeta: https://en.sedaily.com/world/2026/12/16/coffee-sales-and-room-charges-trumps-business-pitch-at-g20 · https://www.rollingstone.com/politics/politics-features/trump-g20-doral-ethical-nightmare-1235676294/
+- Atlanta / frase de Lavrov / chegada a Miami com bandeira russa: https://keyt.com/politics/cnn-us-politics/2026/10/30/g20-photo-scrapped-amid-tensions-over-russian-foreign-ministers-presence/ · https://www.ibtimes.co.uk/lavrov-miami-russian-flag-g20-summit-1838608 · vídeo MFA Rússia https://x.com/mfa_russia/status/2132200334688690289
+- Água a $3, garrafas azuis dos líderes, correspondente do NYT: https://www.thedailybeast.com/rubio-forced-to-axe-photo-op-before-trump-golf-club-summit (via pesquisa) 
+- Trump parece adormecer: https://www.thedailyjagran.com/world/news/donald-trump-appears-to-doze-off-at-g20-summit-sparks-mockery-viral-video-10339931 · https://x.com/atrupar/status/2132531656275689803
+- ⚠️ "How many more soldiers will you sacrifice" vem de UM relato (UNN); o roteiro diz "according to reports". A data do "He doesn't listen" de Merz também só tem uma fonte (bluewin).
