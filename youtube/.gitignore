@@ -3,3 +3,4 @@ data/*.geojson
 */build/
 */out/
 __pycache__/
+*/build_*/
