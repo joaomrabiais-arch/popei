@@ -333,8 +333,8 @@ def render_shot(job):
     else:  # clip / sot
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{job.get('start', 0):.3f}", "-t", f"{secs:.3f}", "-i", job["src"]]
         # low-res sources: denoise lightly, lanczos upscale, then sharpen (cheap "enhance")
-        lowres = vheight(job["src"]) < 1000
-        pre = "hqdn3d=1.5:1.5:4:4," if lowres else ""
+        lowres = vheight(job["src"]) < 1000 or bool(job.get("crop"))
+        pre = (f"crop={job['crop']}," if job.get("crop") else "") + ("hqdn3d=1.5:1.5:4:4," if lowres else "")
         post = ",unsharp=5:5:0.7:5:5:0.0" if lowres else ""
         g = (f"[0:v]{pre}split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[bg];"
              f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease:flags=lanczos{post}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1")
@@ -709,7 +709,7 @@ def main():
                 if s["_part"] == 0:
                     sfx += [(t - 0.35, "whoosh"), (t, "hit")]
             else:
-                job["src"] = s["src"]; job["start"] = s.get("start", 0)
+                job["src"] = s["src"]; job["start"] = s.get("start", 0); job["crop"] = s.get("crop")
             jobs.append(job)
             segs.append({"kind": "shot", "video": out, "secs": sd, "t": t})
             t += sd; off += sd

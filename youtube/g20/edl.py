@@ -31,6 +31,9 @@ TAG_UKR = T("UKRAINE · RUSSIAN STRIKES THIS MONTH", "UCRÂNIA · ATAQUES RUSSOS
 TAG_DOZE = T("ROUND TABLE · DAY 2", "MESA REDONDA · DIA 2")
 
 
+UA_CROP = "888:500:196:288"  # cut out the clip's burned-in captions ("X region / Russian terror")
+
+
 def C(clip, start, **k):
     return {"clip": clip, "start": start, **k}
 
@@ -74,7 +77,7 @@ TIMELINE = [
         K(card="bill", head=T("G20 PRESS CENTER", "CENTRO DE IMPRENSA G20"), tip=T("ADD A TIP?", "ADICIONAR GORJETA?"),
           rows=[(T("Trump water", "Água Trump"), "$3.00"), (T("Coffee", "Café"), "$3.00")], w=0.9, sync="bottle of water"),
         P("sessao2-*", w=0.9, sync="refused to sign"),
-        C("collins-presser-AP.mp4", 42.0, w=1.1, cap=T("\"Listen to me!\"", "\"Me escute!\""), credit=AP, tag=TAG_PRESSER, sync="loses his patience"),
+        C("collins-presser-AP.mp4", 41.0, end=43.8, w=1.1, cap=T("\"Listen to me!\"", "\"Me escute!\""), credit=AP, tag=TAG_PRESSER, sync="loses his patience"),
         P(FAMILY_WIDE[0], w=1.0),
         K(card="big", kicker=T("Miami · December 2026", "Miami · Dezembro de 2026"),
           text=T("EVERYTHING THAT HAPPENED AT THE G20", "TUDO O QUE ACONTECEU NO G20"), size=116, w=1.2),
@@ -104,7 +107,7 @@ TIMELINE = [
             ("•", T("Germany · Italy · Argentina: at Doral", "Alemanha · Itália · Argentina: no Doral"), AMBER)], sync="half of the leaders"),
         K(card="big", kicker=T("Miami-Dade security bill", "Conta de segurança de Miami-Dade"), text="$13.98M", color=RED,
           sub=T("Federal reimbursement: not yet decided", "Reembolso federal: ainda indefinido"), size=180, sync="estimates its own bill"),
-        C("maralago-dinner.mp4", 210, credit=HILL, tag=TAG_DINNER),
+        C("maralago-dinner.mp4", 210, end=217.5, credit=HILL, tag=TAG_DINNER),
         K(card="big", kicker=T("Sen. Thom Tillis (R)", "Senador Thom Tillis (republicano)"), text=T("\"ABSURD\"", "\"ABSURDO\""), size=170),
     ]},
     # ------------------------------------------------------------------ 03 water
@@ -143,9 +146,9 @@ TIMELINE = [
             ("✓", T("Vladimir Putin — invited (by video)", "Vladimir Putin — convidado (por vídeo)"), GREEN),
             ("✕", T("Volodymyr Zelenskyy — not invited", "Volodymyr Zelensky — não convidado"), RED)], w=1.6, sync="wasn't invited"),
         P("sessao2-*"),
-        C("zelensky-statement.mp4", 14, credit=UA, tag=TAG_UKR),
+        C("zelensky-statement.mp4", 14, crop=UA_CROP, credit=UA, tag=TAG_UKR),
         K(card="big", kicker="Donald Trump", text=T("\"RUSSIA IS A MEMBER OF THE G20.\"", "\"A RÚSSIA É MEMBRO DO G20.\""), size=110),
-        C("zelensky-statement.mp4", 30, tag=TAG_UKR),
+        C("zelensky-statement.mp4", 30, crop=UA_CROP, tag=TAG_UKR),
         K(card="big", text=T("17 GUEST COUNTRIES. NOT UKRAINE.", "17 PAÍSES CONVIDADOS. A UCRÂNIA NÃO."), size=110, sync="from Poland to Vietnam"),
         K(card="list", title=T("Also not invited", "Também não convidados"), rows=[
             ("✕", T("United Nations", "Nações Unidas"), RED), ("✕", T("IMF", "FMI"), RED), ("✕", T("World Bank", "Banco Mundial"), RED)], sync="the IMF and the World Bank"),
@@ -222,7 +225,7 @@ TIMELINE = [
         KEY("the line that went around the world", "THE LINE THAT WENT VIRAL", "a frase que rodou o mundo", "A FRASE QUE VIRALIZOU"),
     ], "shots": [
         C("merz-x.mp4", 63.0, tag=TAG_ROOM),
-        C("zelensky-statement.mp4", 25.0, credit=UA, tag=TAG_UKR),
+        C("zelensky-statement.mp4", 25.0, crop=UA_CROP, credit=UA, tag=TAG_UKR),
         C("merz-x.mp4", 95.0, tag=TAG_MERZ),
     ]},
     {"id": "07B/sot", "sot": "merz-x.mp4", "start": 104.0, "end": 112.0, "credit": WH, "tag": TAG_MERZ, "subs": [
@@ -237,7 +240,7 @@ TIMELINE = [
     ], "shots": [
         C("merz-x.mp4", 118.0, w=1.3, tag=TAG_ROOM),
         P("sessao1-*", cap=T("UK PM Andy Burnham: \"One person could end the killing now\"", "Premiê britânico: \"Uma pessoa poderia acabar com a matança agora\"")),
-        C("zelensky-statement.mp4", 43.0, credit=UA, tag=TAG_UKR),
+        C("zelensky-statement.mp4", 43.0, crop=UA_CROP, credit=UA, tag=TAG_UKR),
         K(card="big", kicker="Friedrich Merz", text=T("\"HE DOESN'T LISTEN.\"", "\"ELE NÃO ESCUTA.\""), size=140, sync="He doesn't listen"),
         C("maralago-dinner.mp4", 260, cap=T("Night: Mar-a-Lago", "Noite: Mar-a-Lago"), credit=HILL, tag=TAG_DINNER),
         C("merz-x.mp4", 66.0, cap=T("Day: the summit table", "Dia: a mesa da cúpula"), credit=WH, tag=TAG_ROOM),
@@ -331,7 +334,7 @@ TIMELINE = [
         P(FRONT[0], cap=T("CHINA: THE FRONT ROW", "CHINA: A PRIMEIRA FILA")),
         C("lavrov-arrival-mfa.mp4", 14.0, cap=T("RUSSIA: THE PHOTOS IT WANTED", "RÚSSIA: AS FOTOS QUE QUERIA"), tag=TAG_ARRIVAL),
         C("merz-x.mp4", 80.0, cap=T("EUROPE: FACE TO FACE WITH RUSSIA", "EUROPA: CARA A CARA COM A RÚSSIA"), tag=TAG_MERZ),
-        C("zelensky-statement.mp4", 70, cap=T("UKRAINE: OUTSIDE THE ROOM", "UCRÂNIA: DO LADO DE FORA"), tag=TAG_UKR),
+        C("zelensky-statement.mp4", 55, crop=UA_CROP, cap=T("UKRAINE: OUTSIDE THE ROOM", "UCRÂNIA: DO LADO DE FORA"), tag=TAG_UKR),
         C("lula-seated.mp4", 2.0, cap=T("BRAZIL: SAID NO", "BRASIL: DISSE NÃO"), tag=TAG_ROOM),
         P(FAMILY_WIDE[1], w=1.4),
         K(card="big", text=T("IN MIAMI, THE TABLE HAD A HEAD.", "EM MIAMI, A MESA TINHA CABECEIRA."), size=120, w=1.3),
