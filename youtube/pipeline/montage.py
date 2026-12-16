@@ -17,6 +17,7 @@ FONT_X = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
 FONT_M = "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"
 AMBER = (242, 169, 59); RED = (226, 61, 52); WHITE = (245, 247, 250); MUTED = (170, 180, 195)
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+STYLE_V = 2  # bump to re-render cards after a style change
 GRADE = "eq=contrast=1.07:saturation=0.9:gamma=0.97,vignette=PI/5"
 PIPER = os.path.join(os.path.dirname(__file__), "..", "g20", "assets", "piper", "en_US-ryan-high.onnx")
 
@@ -135,7 +136,14 @@ def card(spec, path):
         d.text((150, 120), spec["title"].upper(), font=font(FONT_X, 70), fill=AMBER)
         f = font(FONT_B, 62); y = 290
         for mark, txt, col in spec["rows"]:
-            d.text((150, y), mark, font=font(FONT_X, 66), fill=col)
+            cx, cy = 185, y + 38
+            if mark == "✕":
+                d.line([(cx - 26, cy - 26), (cx + 26, cy + 26)], fill=col, width=12)
+                d.line([(cx - 26, cy + 26), (cx + 26, cy - 26)], fill=col, width=12)
+            elif mark == "✓":
+                d.line([(cx - 28, cy), (cx - 8, cy + 24), (cx + 30, cy - 28)], fill=col, width=12, joint="curve")
+            else:
+                d.text((150, y), mark, font=font(FONT_X, 66), fill=col)
             d.text((260, y), txt, font=f, fill=WHITE); y += 118
     elif kind == "bill":
         x0 = 620; d.rectangle([x0, 140, W - x0, 940], fill=(240, 238, 230))
@@ -321,7 +329,7 @@ def main():
             ovs = []
             for i, (a, b, txt) in enumerate(s.get("subs", [])):
                 png = os.path.join(build, f"sot_{bid}_{i}.png".replace("/", "_"))
-                ov_caption(txt, png, size=52, color=(255, 230, 120)); ovs.append((png, a, b))
+                ov_caption(txt, png, size=52, color=(255, 230, 120)); ovs.append((png, a, b - 0.06))
             if s.get("lower"):
                 png = os.path.join(build, f"sotl_{bid}.png".replace("/", "_")); ov_lower(*s["lower"], png); ovs.append((png, 0.3, min(secs, 5.5)))
             if s.get("credit"):
@@ -358,7 +366,7 @@ def main():
             chapter_n += 1
             chapters.append((t, item["chapter"]))
         for k, (s, sd) in enumerate(zip(shots, secs)):
-            h = hashlib.md5(json.dumps([s, round(sd, 2)], sort_keys=True).encode()).hexdigest()[:8]
+            h = hashlib.md5(json.dumps([s, round(sd, 2), STYLE_V if s["type"] == "card" else 0], sort_keys=True).encode()).hexdigest()[:8]
             out = os.path.join(build, f"{bid}_{k:02d}_{h}.mp4")
             ovs = []
             if k == 0 and item.get("chapter"):
